@@ -24,6 +24,12 @@ const config: NextConfig = {
   // through Next.js: the browser hits same-origin /api/booking/* and we
   // forward server-side. Keep this server-only — never expose the upstream
   // URL to the client bundle.
+  async redirects() {
+    return [
+      { source: "/", destination: "/booking", permanent: false },
+    ];
+  },
+
   async rewrites() {
     return [
       {
