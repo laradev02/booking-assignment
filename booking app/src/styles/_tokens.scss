@@ -1,0 +1,20 @@
+// Mirror of the Figma variables so SCSS files can reference them too.
+// Tailwind reads its own set in tailwind.config.ts — keep both in sync.
+
+$neutral-100: #f3f3f3;
+$neutral-200: #c6c6c6;
+$neutral-300: #5e5e5e;
+$neutral-400: #1f1f1f;
+$white: #ffffff;
+$overlay: rgba(0, 0, 0, 0.5);
+
+$ink: $neutral-400;
+$muted: $neutral-300;
+$line: $neutral-200;
+$surface: $neutral-100;
+$danger: #e02626;
+
+$shadow-card: 0 4px 18px 0 rgba(0, 0, 0, 0.1);
+
+$font-sans: "Roboto", system-ui, sans-serif;
+$font-serif: "Playfair Display", Georgia, serif;

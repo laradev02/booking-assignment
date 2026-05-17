@@ -1,0 +1,66 @@
+@use "./tokens" as *;
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html,
+  body {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-white text-ink font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button {
+    @apply font-sans;
+  }
+
+  *:focus-visible {
+    outline: 2px solid $ink;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .ui-eyebrow {
+    @apply text-eyebrow uppercase text-muted tracking-[0.2px];
+  }
+
+  .ui-display {
+    @apply font-serif text-display text-ink;
+  }
+
+  .ui-body {
+    @apply text-body text-ink tracking-[0.2px];
+  }
+
+  // 3px scrollbar with a Neutrals-400 thumb — used on the cart / reservation
+  // summary scroll areas.
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: $ink transparent;
+
+    &::-webkit-scrollbar {
+      width: 3px;
+      height: 3px;
+    }
+
+    &::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background: $ink;
+      border-radius: 9999px;
+    }
+  }
+}
